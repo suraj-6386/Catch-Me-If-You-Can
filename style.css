@@ -1,0 +1,143 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(to right, #f8fafc, #eef2ff);
+  text-align: center;
+  color: #1e293b;
+  overflow-x: hidden;
+}
+
+/* DASHBOARD */
+.dashboard {
+  display: flex;
+  justify-content: space-evenly;
+  padding: 14px;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  font-size: 13px;
+  color: #64748b;
+}
+
+.stat strong {
+  font-size: 22px;
+  color: #0f172a;
+}
+
+h1 {
+  margin: 16px 0 6px;
+}
+
+/* PUZZLE */
+.puzzle {
+  font-style: italic;
+  color: #475569;
+  margin-bottom: 14px;
+  min-height: 40px;
+}
+
+.animate {
+  animation: fadeSlide 0.4s ease;
+}
+
+@keyframes fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* BOARD */
+#board {
+  width: 900px;
+  height: 480px;
+  margin: 0 auto;
+  background: linear-gradient(135deg, #ffffff, #f1f5f9);
+  border-radius: 14px;
+  border: 2px dashed #c7d2fe;
+  position: relative;
+  overflow: hidden;
+}
+
+/* BALL */
+#ball {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  position: absolute;
+  cursor: grab;
+  background: radial-gradient(circle at top, #ffffff, #6366f1);
+  box-shadow: 0 6px 14px rgba(99,102,241,0.35);
+  transition: left 0.12s linear, top 0.12s linear, transform 0.15s;
+}
+
+/* CONTROLS */
+.controls { margin-top: 12px; }
+
+button {
+  padding: 8px 16px;
+  border-radius: 10px;
+  border: none;
+  background: #6366f1;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover { background: #4f46e5; }
+
+#message {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #16a34a;
+}
+
+/* BIG SPARKLES */
+/* ===== BIG CELEBRATION PARTICLES ===== */
+
+.particle {
+  position: fixed;
+  pointer-events: none;
+  opacity: 0.95;
+  animation: explode 1.2s ease-out forwards;
+}
+
+/* particle shapes */
+.particle.circle {
+  border-radius: 50%;
+}
+
+.particle.star {
+  clip-path: polygon(
+    50% 0%,
+    61% 35%,
+    98% 35%,
+    68% 57%,
+    79% 91%,
+    50% 70%,
+    21% 91%,
+    32% 57%,
+    2% 35%,
+    39% 35%
+  );
+}
+
+.particle.shard {
+  border-radius: 2px;
+}
+
+/* animation */
+@keyframes explode {
+  to {
+    transform: translate(var(--x), var(--y)) rotate(var(--r)) scale(0);
+    opacity: 0;
+  }
+}

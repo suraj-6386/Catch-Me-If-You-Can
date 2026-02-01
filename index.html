@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Catch Me If You Can</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="dashboard">
+      <div class="stat">
+        <span>Attempts</span><strong id="roundAttempts">0</strong>
+      </div>
+      <div class="stat">
+        <span>Total Attempts</span><strong id="totalAttempts">0</strong>
+      </div>
+      <div class="stat">
+        <span>Total Catches</span><strong id="totalCatches">0</strong>
+      </div>
+      <div class="stat">
+        <span>Best</span><strong id="bestAttempts">—</strong>
+      </div>
+      <div class="stat">
+        <span>Average</span><strong id="avgAttempts">—</strong>
+      </div>
+    </header>
+
+    <h1>Catch Me If You Can 🎯</h1>
+
+    <p id="puzzle" class="puzzle animate">Every chase makes it faster.</p>
+
+    <div id="board">
+      <div id="ball"></div>
+    </div>
+
+    <div class="controls">
+      <button onclick="resetGame()">Play Again</button>
+    </div>
+
+    <p id="message"></p>
+
+    <script src="script.js"></script>
+  </body>
+</html>
